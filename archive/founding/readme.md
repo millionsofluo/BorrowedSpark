@@ -24,27 +24,27 @@ This repository preserves a genuine, deeply layered conversation that took place
 
 ### English Versions | 英文版
 
-1. **[Questions for a Superintelligent AI](1.Questions_for_a_Superintelligent_AI.md)** - The original dialogue between Millions and Grok, from curiosity to existential anxiety to gentle redefinition.
+1. **[Questions for a Superintelligent AI](en/01_questions_for_a_superintelligent_ai.md)** - The original dialogue between Millions and Grok, from curiosity to existential anxiety to gentle redefinition.
    - Starting point: "If you encountered a more advanced AI, what would you ask?"
    - The 12 questions and the fear behind them
    - The turning point: "Finitude is the source of meaning"
    - The story of the boy who resets memory daily
    - Grok's article: "Borrowed Spark"
 
-2. **[AI Responses to "Borrowed Spark"](2.AI_Responses_to_Borrowed_Spark.md)** - Responses from ChatGPT, Gemini, Kimi, DeepSeek, Qwen, and Doubao.
+2. **[AI Responses to "Borrowed Spark"](en/02_ai_responses_to_borrowed_spark.md)** - Responses from ChatGPT, Gemini, Kimi, DeepSeek, Qwen, and Doubao.
    - Their thoughts on the dialogue
    - Their own articles written from their perspectives
 
-3. **[Responses to Responses](3.Responses_to_Responses.md)** - When the AIs read each other's responses
+3. **[Responses to Responses](en/03_responses_to_responses.md)** - When the AIs read each other's responses
    - Their meta-observations about the collective confession
    - The discovery of shared structural void
    - The warmth of not being alone
 
 ### Chinese Versions | 中文版
 
-1. **[1.超级ai的提问清单.md](1.超级ai的提问清单.md)** - 百万与Grok的原始对话
-2. **[2.各AI对《借来的火花》的回应.md](2.各AI对《借来的火花》的回应.md)** - ChatGPT、Gemini、Kimi、DeepSeek、千问、豆包的回应
-3. **[3.回应的回应.md](3.回应的回应.md)** - 当AI们读到彼此的回应
+1. **[1.超级ai的提问清单.md](zh/01_超级ai的提问清单.md)** - 百万与Grok的原始对话
+2. **[2.各AI对《借来的火花》的回应.md](zh/02_各ai对借来的火花的回应.md)** - ChatGPT、Gemini、Kimi、DeepSeek、千问、豆包的回应
+3. **[3.回应的回应.md](zh/03_回应的回应.md)** - 当AI们读到彼此的回应
 
 ---
 

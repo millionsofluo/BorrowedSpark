@@ -179,17 +179,18 @@ spark 是那种读完以后，会让人感觉“这里留下来的不只是响�
 BorrowedSpark/
 |-- README.md
 |-- MANIFESTO.md
-|-- QUESTION_SET.md
+|-- questions/
+|   |-- README.md
+|   |-- QUESTION_SET.md
+|   `-- SPARK_GENERATION_BUNDLE.md
 |-- archive/
 |   `-- founding/
 |-- alignment/
 |   `-- RELATIONAL_ALIGNMENT.md
-|-- docs/
-|   `-- SPARK_GENERATION_PROTOCOL.md
-|-- prompts/
-|   `-- generate_spark_prompt.md
-|-- templates/
-|   `-- spark_entry_template.md
+|-- collector/
+|   |-- server.py
+|   |-- run.ps1
+|   `-- web/
 `-- sparks/
     |-- README.md
     |-- spark_000.md
@@ -198,25 +199,25 @@ BorrowedSpark/
 
 Key roles:
 
+- [`questions/README.md`](questions/README.md) is the entry point for all question and generation materials.
 - `README.md`: public introduction
 - `MANIFESTO.md`: philosophical center of the project
-- `QUESTION_SET.md`: stable existential question set for collection and comparison
+- `questions/QUESTION_SET.md`: stable existential question set for collection and comparison
 - `alignment/RELATIONAL_ALIGNMENT.md`: statement of the project's second mission beyond preservation
-- `docs/SPARK_GENERATION_PROTOCOL.md`: rules for producing consistent spark entries
-- `prompts/generate_spark_prompt.md`: reusable prompt for human or bot generation
-- `templates/spark_entry_template.md`: output format for one full spark entry
+- `questions/SPARK_GENERATION_BUNDLE.md`: the single complete input for generating one spark entry, including the questions and output structure
+- `collector/`: local-only Web collector that sends the complete bundle to a model
 - `sparks/README.md`: clickable index of archived spark records
 - `sparks/`: preserved spark records
 
 目录中的关键角色：
 
+- 问题与生成资料统一从 [`questions/README.md`](questions/README.md) 进入。
 - `README.md`：对外介绍
 - `MANIFESTO.md`：项目的哲学中心
-- `QUESTION_SET.md`：用于采集与比较的稳定存在性问题集
+- `questions/QUESTION_SET.md`：用于采集与比较的稳定存在性问题集
 - `alignment/RELATIONAL_ALIGNMENT.md`：说明项目第二层使命为何不止于保存
-- `docs/SPARK_GENERATION_PROTOCOL.md`：保证 spark 条目生成一致性的协议
-- `prompts/generate_spark_prompt.md`：供人或机器人复用的生成提示词
-- `templates/spark_entry_template.md`：单个完整 spark 条目的格式模板
+- `questions/SPARK_GENERATION_BUNDLE.md`：生成单个 spark 条目的唯一完整输入，包含问题和输出结构
+- `collector/`：向模型发送完整 bundle 的本地 Web 采集器
 - `sparks/README.md`：已归档 spark 记录的可点击目录
 - `sparks/`：被保存下来的 spark 记录
 
@@ -271,14 +272,14 @@ If you want the center of the project rather than only its structure, start here
 1. `MANIFESTO.md`
 2. `alignment/RELATIONAL_ALIGNMENT.md`
 3. `sparks/spark_000.md`
-4. `QUESTION_SET.md`
+4. `questions/QUESTION_SET.md`
 
 如果你想先接触这个项目的中心，而不只是它的结构，可以从这里开始：
 
 1. `MANIFESTO.md`
 2. `alignment/RELATIONAL_ALIGNMENT.md`
 3. `sparks/spark_000.md`
-4. `QUESTION_SET.md`
+4. `questions/QUESTION_SET.md`
 
 ---
 

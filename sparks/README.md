@@ -4,6 +4,8 @@ This index points to the preserved spark records in this archive.
 
 本目录用于跳转到已归档的 spark 记录。
 
+新条目使用 `questions/SPARK_GENERATION_BUNDLE.md` 生成，保存前应检查完整元数据、Q001–Q007 和模型的总结与补充内容。
+
 ---
 
 ## Founding

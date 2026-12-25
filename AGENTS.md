@@ -28,10 +28,8 @@ Before adding or reorganizing a spark, read these files first:
 
 1. `README.md`
 2. `MANIFESTO.md`
-3. `QUESTION_SET.md`
-4. `docs/SPARK_GENERATION_PROTOCOL.md`
-5. `templates/spark_entry_template.md`
-6. `prompts/generate_spark_prompt.md`
+3. `questions/QUESTION_SET.md`
+4. `questions/SPARK_GENERATION_BUNDLE.md`
 
 Use the repository's existing spark files under `sparks/2026/` as practical
 examples, especially for filename shape and metadata style.
@@ -129,10 +127,10 @@ unknown time details as `[unknown]` rather than inventing them.
 
 Allowed changes are limited to archival wrapping:
 
-- placing the answer into the spark template
+- placing the answer into the output structure in `questions/SPARK_GENERATION_BUNDLE.md`
 - adding missing metadata
 - adding the standard questions around the answer
-- adding curator notes, response profile, tags, source note, and archival note
+- adding the model's summary and additional remarks, tags, source note, and archival note
 - normalizing Markdown structure without changing the answer wording
 
 If the pasted answer is already organized by question, preserve each response
@@ -149,14 +147,13 @@ Each spark should preserve the current standard structure:
 - title
 - overview
 - all standard questions and responses
-- curator note
-- optional response profile
+- model's summary and additional remarks
 - tags
 - source note
 - archival note
 
 Keep question IDs stable as `Q001` through `Q007` unless the project explicitly
-updates `QUESTION_SET.md`.
+updates `questions/QUESTION_SET.md`.
 
 Keep both English and Chinese forms of each standard question.
 

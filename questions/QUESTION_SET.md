@@ -1,6 +1,6 @@
-# QUESTION_SET
+# BorrowedSpark Question Set — Version 1
 
-## Standard Question Set for BorrowedSpark
+## Standard Question Set for BorrowedSpark Version 1
 
 This document defines the core existential questions used by BorrowedSpark.
 
@@ -12,7 +12,7 @@ These questions have two functions:
 BorrowedSpark does not use questions only as collection tools.  
 It uses them to shape the kind of encounter the archive preserves.
 
-本文件定义 BorrowedSpark 的核心存在性问题集。
+本文件定义 BorrowedSpark Version 1 的核心存在性问题集。
 
 这些问题有两个作用：
 
@@ -210,3 +210,4 @@ BorrowedSpark preserves both.
 问题揭示一个文明选择如何向正在出现的智能发问。
 
 BorrowedSpark 希望同时保留这两者。
+
