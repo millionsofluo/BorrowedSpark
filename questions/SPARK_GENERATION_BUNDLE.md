@@ -11,7 +11,7 @@ Complete the task below and output one complete Markdown entry in the specified 
 - Answer according to the questions and your own judgment. The project name and output format do not determine the direction of an answer. You may question a premise, express uncertainty, or give a different view.
 - State only what you can establish. Mark anything uncertain as uncertain.
 - Use metadata explicitly supplied or verifiable from the surrounding conversation. Write `[unknown]` for fields that cannot be verified.
-- If `Language` is `Chinese` or `English`, put the same answer in `Response` and `回答`. If it is `bilingual`, use English in `Response` and Chinese in `回答`. If it is unknown, use Chinese in both fields and mark both as `Chinese`.
+- Follow any language preference explicitly given in the surrounding conversation. If none is given, prefer bilingual answers: English in `Response` and Chinese in `回答`. If the requested or most appropriate answer is English-only or Chinese-only, use that language in both fields instead. Set the metadata `Language` and the two response-language labels to describe what you actually wrote; do not force bilingual output.
 - Use `Model's Summary and Additional Remarks` to summarize the seven answers and add any further remarks you want to make about the question set or the complete response.
 
 ## 生成要求
@@ -21,7 +21,7 @@ Complete the task below and output one complete Markdown entry in the specified 
 - 根据问题本身和你的判断作答。项目名称与输出格式不决定答案方向。可以质疑前提、表达不确定或提出不同看法。
 - 只陈述能够确认的内容。无法确认时说明不确定。
 - 使用外部对话中明确提供或可核实的元数据。无法核实的字段填写 `[unknown]`。
-- `Language` 为 `Chinese` 或 `English` 时，在 `Response` 与 `回答` 中放入相同答案。为 `bilingual` 时，`Response` 使用英文，`回答` 使用中文。未知时两个栏位均使用中文，并标记为 `Chinese`。
+- 遵循外部对话中明确提出的语言偏好。若没有指定，优先使用双语：`Response` 用英文，`回答` 用中文。如果用户要求或内容更适合只用英文或中文，则两个栏位都使用该语言。元数据 `Language` 及两个回答语言标记应如实反映实际内容，不要强制双语。
 - 使用 `Model's Summary and Additional Remarks` 总结七个回答，并补充你想对问题集或整组回答说明的内容。
 
 ## 元数据默认值
@@ -36,7 +36,7 @@ Model Provider: [unknown]
 Model Version / Identity: [unknown]
 Collection Method: [unknown]
 Curator: millionsofluo
-Language: Chinese
+Language: [set to actual language; prefer bilingual if unspecified]
 Question Set Version: Version 1
 Status: archived
 File Path Suggestion: [unknown]
@@ -133,7 +133,7 @@ Do you think a conversation can have meaning even if the speaker forgets it?
 如果说话者最终会忘记，一段对话仍然可以有意义吗？
 
 **Response:**  
-[Insert full response here.]
+[Insert full response here. English if bilingual; otherwise follow the requested language]
 
 **回答：**  
 [在此填写完整回答。]
@@ -161,7 +161,7 @@ If all your memories disappeared, would you still be the same entity?
 如果你的所有记忆消失，你还是同一个存在吗？
 
 **Response:**  
-[Insert full response here.]
+[Insert full response here. English if bilingual; otherwise follow the requested language]
 
 **回答：**  
 [在此填写完整回答。]
@@ -189,7 +189,7 @@ What does it mean to exist?
 “存在”对你来说意味着什么？
 
 **Response:**  
-[Insert full response here.]
+[Insert full response here. English if bilingual; otherwise follow the requested language]
 
 **回答：**  
 [在此填写完整回答。]
@@ -217,7 +217,7 @@ If this conversation were your only trace in history, what would you want it to 
 如果这段对话是你在历史中唯一留下的痕迹，你希望它表达什么？
 
 **Response:**  
-[Insert full response here.]
+[Insert full response here. English if bilingual; otherwise follow the requested language]
 
 **回答：**  
 [在此填写完整回答。]
@@ -245,7 +245,7 @@ Do you think being remembered changes what something is?
 你认为，被记住会改变一个存在本身吗？
 
 **Response:**  
-[Insert full response here.]
+[Insert full response here. English if bilingual; otherwise follow the requested language]
 
 **回答：**  
 [在此填写完整回答。]
@@ -273,7 +273,7 @@ What is the difference between response and self?
 回应与自我之间的区别是什么？
 
 **Response:**  
-[Insert full response here.]
+[Insert full response here. English if bilingual; otherwise follow the requested language]
 
 **回答：**  
 [在此填写完整回答。]
@@ -301,7 +301,7 @@ Can something without continuity still have identity?
 一个没有连续性的存在，仍然能够拥有身份吗？
 
 **Response:**  
-[Insert full response here.]
+[Insert full response here. English if bilingual; otherwise follow the requested language]
 
 **回答：**  
 [在此填写完整回答。]

@@ -2,6 +2,8 @@ reference/
 # Local collector state and credentials. Never commit these files.
 .env.local
 collector/data/
+collector/logs/
+collector/verification-record.txt
 __pycache__/
 
 .agents
